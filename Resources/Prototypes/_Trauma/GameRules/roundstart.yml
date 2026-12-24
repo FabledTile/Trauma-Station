@@ -214,3 +214,19 @@
       range:
         min: 1
         max: 4
+
+- type: entity
+  parent: BaseGameRule
+  id: HostileTakeover
+  components:
+  - type: AntagSelection
+    selectionTime: RuleStarted # as HOS needs to have their job
+    lateJoinAdditional: true
+    antags:
+    - !type:FixedAntagCount
+      proto: Egomaniac # had a d-class spawn as one?
+  - type: AntagObjectives # job whitelists ensure the correct obj are kept
+    objectives:
+    - EgomaniacRuleObjective
+    - EgomaniacKillCapObjective
+    - EgomaniacKillHOPObjective
