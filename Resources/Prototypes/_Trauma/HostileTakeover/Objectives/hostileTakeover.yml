@@ -16,7 +16,6 @@
     roles:
     - EgomaniacRole
 
-
 - type: entity
   parent: BaseEgoObjective
   id: EgomaniacRuleObjective

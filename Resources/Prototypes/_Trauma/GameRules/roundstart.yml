@@ -225,7 +225,7 @@
     antags:
     - !type:FixedAntagCount
       proto: Egomaniac # had a d-class spawn as one?
-  - type: AntagObjectives # job whitelists ensure the correct obj are kept
+  - type: AntagObjectives
     objectives:
     - EgomaniacRuleObjective
     - EgomaniacKillCapObjective
