@@ -224,7 +224,7 @@
     lateJoinAdditional: true
     antags:
     - !type:FixedAntagCount
-      proto: Egomaniac # had a d-class spawn as one?
+      proto: Egomaniac
   - type: AntagObjectives
     objectives:
     - EgomaniacRuleObjective

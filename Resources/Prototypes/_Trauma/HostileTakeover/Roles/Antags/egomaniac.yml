@@ -7,9 +7,12 @@
   setPreference: true
   objective: roles-antag-egomaniac-objective
   guides: [ HostileTakeover ]
-  #requirements:
-  #- !type:OverallPlaytimeRequirement # make into 5 HOS hours or summin
-  #  time: 1h
+  requirements:
+  - !type:OverallPlaytimeRequirement
+    time: 5h
+  - !type:RoleTimeRequirement
+    role: JobHeadOfSecurity
+    time: 2h
 
 - type: antagSpecifier
   abstract: true
@@ -22,10 +25,8 @@
   - Egomaniac
   briefing:
     text: egomaniac-role-greeting
-    color: Red # check if right
-    sound: "/Audio/Ambience/Antag/headrev_start.ogg" # get new sound
-  #components:
-  #- type: Egomaniac
+    color: Red
+    sound: "/Audio/Ambience/Antag/headrev_start.ogg" # uses this until get a better one
   mindRoles:
   - MindRoleEgomaniac
   JobWhitelist:

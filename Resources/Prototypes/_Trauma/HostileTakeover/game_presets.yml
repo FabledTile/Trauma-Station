@@ -11,8 +11,10 @@
   description: hostile-takeover-description
   rules:
   - HostileTakeover
-  #- SubGamemodesRule enable when works
-  #- BasicStationEventScheduler
-  #- MeteorSwarmScheduler
-  #- SpaceTrafficControlEventScheduler
-  #- BasicRoundstartVariation
+  - BasicRoundstartVariation
+  - BasicStationEventScheduler
+  - BasicAntagEventScheduler
+  - ModerateAntagEventScheduler
+  - MeteorSwarmScheduler
+  - SpaceTrafficControlEventScheduler
+  - SubGamemodesRule
